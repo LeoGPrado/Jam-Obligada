@@ -10,8 +10,12 @@ public class Gift : MonoBehaviour
 
     private bool inRange;
     private bool hasStartedQTE;
+    public bool replaced = false;
+    public bool isFail = false;
 
     private Transform player;
+    private Player_Movement player_Move;
+    private Animator anim;
     private QuickTimeEvent QTE;
     void Start()
     {
@@ -26,6 +30,8 @@ public class Gift : MonoBehaviour
         if (player == null)
         {
             player = GameObject.FindGameObjectWithTag("Player").GetComponent<Transform>();
+            anim = GameObject.FindGameObjectWithTag("Player").GetComponentInChildren<Animator>();
+            player_Move = GameObject.FindGameObjectWithTag("Player").GetComponent<Player_Movement>();
         }
         CheckDistance();
         GetInput();
@@ -51,6 +57,8 @@ public class Gift : MonoBehaviour
         {
             if (Input.GetKeyDown(KeyCode.E))
             {
+                anim.SetBool("grab", true);
+                player_Move.canMove = false;
                 StartReplaceGift();
             }
         }
@@ -64,7 +72,10 @@ public class Gift : MonoBehaviour
 
     public void ChangeGift()
     {
+        anim.SetBool("grab", false);
+        player_Move.canMove = true;
         gift.SetActive(false);
         replacedGift.SetActive(true);
+        replaced = true;
     }
 }

@@ -2,24 +2,32 @@ using UnityEngine;
 
 public class Detection_Zone : MonoBehaviour
 {
+    [SerializeField] private GameObject person;
     [SerializeField] private float checkDuration;
     [SerializeField] private float timeBtwCheck;
     private float timer;
 
     [SerializeField] private GameObject chekingZone;
 
+    private Animator anim;
+
     private bool checking;
-    private bool hasTriggered = false;
+    private void Start()
+    {
+        anim = person.GetComponent<Animator>();
+    }
 
     private void Update()
     {
         if (checking)
         {
             chekingZone.SetActive(true);
+            anim.SetBool("peaking", true);
         }
         else
         {
             chekingZone.SetActive(false);
+            anim.SetBool("peaking", false);
         }
 
         //--->Timer
@@ -44,32 +52,5 @@ public class Detection_Zone : MonoBehaviour
             }
         }
 
-    }
-    private void OnTriggerEnter2D(Collider2D collision)
-    {
-        if (collision.CompareTag("Player"))
-        {
-            Player_Movement player = collision.GetComponent<Player_Movement>();
-
-            if (player.IsDetectable)
-            {
-                Debug.Log("Player has been detected");
-                hasTriggered = true;
-            }
-        }
-    }
-
-    private void OnTriggerStay2D(Collider2D collision)
-    {
-        if (collision.CompareTag("Player"))
-        {
-            Player_Movement player = collision.GetComponent<Player_Movement>();
-
-            if (player.IsDetectable)
-            {
-                Debug.Log("Player has been detected");
-                hasTriggered = true;
-            }
-        }
     }
 }

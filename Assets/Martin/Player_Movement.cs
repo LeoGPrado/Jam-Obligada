@@ -10,7 +10,7 @@ public class Player_Movement : MonoBehaviour
     [SerializeField] private LayerMask whatIsGround;
 
     private bool isDetectable = true;
-    private bool canMove = true;
+    public bool canMove = true;
     private bool facingRight = true;
 
 

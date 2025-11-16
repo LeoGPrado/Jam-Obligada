@@ -5,6 +5,7 @@ public class EnterHouse : MonoBehaviour
     [SerializeField] private float minDistance;
     [SerializeField] private Transform enterPos;
     private bool inRange;
+    public bool canEnterHouse = true;
 
     private Transform player;
     private void Start()
@@ -36,7 +37,7 @@ public class EnterHouse : MonoBehaviour
 
     private void TryEnterHouse()
     {
-        if (inRange)
+        if (inRange && canEnterHouse)
         {
             if (Input.GetKeyDown(KeyCode.E))
             {
