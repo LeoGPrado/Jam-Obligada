@@ -1,5 +1,6 @@
 ﻿using System.Collections.Generic;
 using UnityEngine;
+using UnityEngine.Events;
 using UnityEngine.UI;
 
 public class QuickTimeEvent : MonoBehaviour
@@ -26,10 +27,12 @@ public class QuickTimeEvent : MonoBehaviour
     private float arrowPos = 0f;
     private float barWidth;
 
+    private UnityEvent onEndEvent;
+
     void Start()
     {
         barWidth = bar.rect.width;
-        StartQTE();
+        gameObject.SetActive(false);
     }
 
     void Update()
@@ -40,11 +43,13 @@ public class QuickTimeEvent : MonoBehaviour
         CheckInput();
     }
 
-    public void StartQTE()
+    public void StartQTE(UnityEvent action)
     {
+        gameObject.SetActive(true);
         ResetQTE();
         GenerateRandomZones();
         qteActive = true;
+        onEndEvent = action;
     }
 
     private void ResetQTE()
@@ -160,10 +165,12 @@ public class QuickTimeEvent : MonoBehaviour
     private void CompleteQTE()
     {
         qteActive = false;
+        onEndEvent.Invoke();
+        gameObject.SetActive(false);
         Debug.Log("QTE COMPLETED!");
     }
     private void FailQTE()
     {
-        StartQTE();
+        //Reduce life point
     }
 }
