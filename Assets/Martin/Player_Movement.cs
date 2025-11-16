@@ -5,28 +5,32 @@ public class Player_Movement : MonoBehaviour
 {
     [SerializeField] private float speedMove;
     [SerializeField] private float jumpForce;
-
+    [SerializeField] private GameObject model;
     [SerializeField] private Transform groundCheck;
     [SerializeField] private LayerMask whatIsGround;
 
     private bool isDetectable = true;
     private bool canMove = true;
+    private bool facingRight = true;
+
 
     private Rigidbody2D rb2D;
     private SpriteRenderer sprite;
+    private Animator anim;
 
     public bool IsDetectable => isDetectable;
     void Start()
     {
         rb2D = GetComponent<Rigidbody2D>();
         sprite = GetComponentInChildren<SpriteRenderer>();
+        anim = GetComponentInChildren<Animator>();
     }
 
     void Update()
     {
+        anim.SetBool("isGrounded", IsGrounded());
         Jump();
         Hide();
-        Flip();
     }
     private void FixedUpdate()
     {
@@ -37,9 +41,20 @@ public class Player_Movement : MonoBehaviour
     {
         float xInput = Input.GetAxisRaw("Horizontal");
 
+        Flip(xInput);
+
         if (canMove)
         {
             rb2D.linearVelocity = new Vector2(xInput * speedMove, rb2D.linearVelocity.y);
+        }
+
+        if(Mathf.Abs(rb2D.linearVelocityX) > 0.1f)
+        {
+            anim.SetBool("isWalking", true);
+        }
+        else
+        {
+            anim.SetBool("isWalking", false);
         }
     }
 
@@ -49,6 +64,7 @@ public class Player_Movement : MonoBehaviour
         {
             if (Input.GetButtonDown("Jump"))
             {
+                anim.SetTrigger("jump");
                 rb2D.linearVelocity = new Vector2(rb2D.linearVelocity.x, 0f);
 
                 rb2D.AddForce(Vector2.up * jumpForce, ForceMode2D.Impulse);
@@ -62,6 +78,8 @@ public class Player_Movement : MonoBehaviour
         {
             if(Input.GetKey(KeyCode.S) || Input.GetKey(KeyCode.DownArrow))
             {
+                anim.SetBool("isCrouching", true);
+
                 isDetectable = false;
                 canMove = false;
 
@@ -71,6 +89,8 @@ public class Player_Movement : MonoBehaviour
             }
             else
             {
+                anim.SetBool("isCrouching", false);
+
                 isDetectable = true;
                 canMove = true;
 
@@ -86,9 +106,18 @@ public class Player_Movement : MonoBehaviour
         sprite.color = color;
     }
 
-    private void Flip()
+    private void Flip(float xInput)
     {
-
+        if (xInput > 0 && !facingRight)
+        {
+            model.transform.localScale = new Vector3(1, transform.localScale.y, transform.localScale.z);
+            facingRight = true;
+        }
+        else if (xInput < 0 && facingRight)
+        {
+            model.transform.localScale = new Vector3(-1, transform.localScale.y, transform.localScale.z);
+            facingRight = false;
+        }
     }
 
     private bool IsGrounded()
