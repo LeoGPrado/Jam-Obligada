@@ -1,25 +1,25 @@
 fileFormatVersion: 2
-guid: 08cd9db4e8e34a7498f55d3416b057fd
+guid: d73bad6111f793249a3f7a444028a4db
 TextureImporter:
   internalIDToNameTable:
   - first:
-      213: -2277287353138239597
-    second: 20251114_202851_0
+      213: 1807125615787039003
+    second: tiles_0
   - first:
-      213: -6054860281459814537
-    second: 20251114_202851_1
+      213: 349823833441268365
+    second: tiles_1
   - first:
-      213: 4469705163055511989
-    second: 20251114_202851_2
+      213: -6614373457484812694
+    second: tiles_2
   - first:
-      213: 2526075297238061746
-    second: 20251114_202851_3
+      213: 1639214462598301798
+    second: tiles_3
   - first:
-      213: 231601036094682761
-    second: 20251114_202851_4
+      213: 2157240733274199957
+    second: tiles_4
   - first:
-      213: 4974831089368429039
-    second: 20251114_202851_5
+      213: 4798128000316562087
+    second: tiles_5
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -115,133 +115,133 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: 20251114_202851_0
+      name: tiles_0
       rect:
         serializedVersion: 2
-        x: 7
-        y: 142
-        width: 46
-        height: 47
+        x: 6
+        y: 131
+        width: 48
+        height: 48
       alignment: 0
-      pivot: {x: 0.5, y: 0.5}
+      pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 397a4b8c7337560e0800000000000000
-      internalID: -2277287353138239597
+      spriteID: b19de794c23341910800000000000000
+      internalID: 1807125615787039003
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: 20251114_202851_1
+      name: tiles_1
       rect:
         serializedVersion: 2
-        x: 10
-        y: 87
-        width: 46
-        height: 47
+        x: 9
+        y: 76
+        width: 48
+        height: 48
       alignment: 0
-      pivot: {x: 0.5, y: 0.5}
+      pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 77f47fe67a0d8fba0800000000000000
-      internalID: -6054860281459814537
+      spriteID: d827b3e4ce2dad400800000000000000
+      internalID: 349823833441268365
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: 20251114_202851_2
+      name: tiles_2
       rect:
         serializedVersion: 2
-        x: 67
-        y: 88
-        width: 45
-        height: 41
+        x: 66
+        y: 77
+        width: 47
+        height: 42
       alignment: 0
-      pivot: {x: 0.5, y: 0.5}
+      pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 5b937ae0a25970e30800000000000000
-      internalID: 4469705163055511989
+      spriteID: a6e68d682660534a0800000000000000
+      internalID: -6614373457484812694
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: 20251114_202851_3
+      name: tiles_3
       rect:
         serializedVersion: 2
         x: 116
-        y: 88
-        width: 46
-        height: 41
+        y: 77
+        width: 47
+        height: 42
       alignment: 0
-      pivot: {x: 0.5, y: 0.5}
+      pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 2b293cf591c6e0320800000000000000
-      internalID: 2526075297238061746
+      spriteID: 668cad96ed8afb610800000000000000
+      internalID: 1639214462598301798
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: 20251114_202851_4
+      name: tiles_4
       rect:
         serializedVersion: 2
-        x: 7
-        y: 28
-        width: 50
-        height: 51
+        x: 6
+        y: 17
+        width: 52
+        height: 52
       alignment: 0
-      pivot: {x: 0.5, y: 0.5}
+      pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 986390e4aefc63300800000000000000
-      internalID: 231601036094682761
+      spriteID: 597dfc1740f00fd10800000000000000
+      internalID: 2157240733274199957
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: 20251114_202851_5
+      name: tiles_5
       rect:
         serializedVersion: 2
-        x: 67
-        y: 43
-        width: 45
-        height: 41
+        x: 66
+        y: 32
+        width: 47
+        height: 42
       alignment: 0
-      pivot: {x: 0.5, y: 0.5}
+      pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: fe1ff5b94862a0540800000000000000
-      internalID: 4974831089368429039
+      spriteID: 7aa59b5aeff569240800000000000000
+      internalID: 4798128000316562087
       vertices: []
       indices: 
       edges: []
@@ -250,7 +250,7 @@ TextureImporter:
     customData: 
     physicsShape: []
     bones: []
-    spriteID: ca4512f22cec3d54e8f5ab8dcb524294
+    spriteID: 
     internalID: 0
     vertices: []
     indices: 
@@ -260,12 +260,12 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      20251114_202851_0: -2277287353138239597
-      20251114_202851_1: -6054860281459814537
-      20251114_202851_2: 4469705163055511989
-      20251114_202851_3: 2526075297238061746
-      20251114_202851_4: 231601036094682761
-      20251114_202851_5: 4974831089368429039
+      tiles_0: 1807125615787039003
+      tiles_1: 349823833441268365
+      tiles_2: -6614373457484812694
+      tiles_3: 1639214462598301798
+      tiles_4: 2157240733274199957
+      tiles_5: 4798128000316562087
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 
