@@ -1,10 +1,10 @@
 fileFormatVersion: 2
-guid: 7996708756ab5e644b64d5a844929985
+guid: 7fa9e3658ed2b674680362f898d896d3
 TextureImporter:
   internalIDToNameTable:
   - first:
-      213: -60442865172839016
-    second: personabuscando_0
+      213: 1631959329722099045
+    second: "ni\xF1abuscando_0"
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -100,13 +100,13 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: personabuscando_0
+      name: "ni\xF1abuscando_0"
       rect:
         serializedVersion: 2
-        x: 4
-        y: 12
+        x: 5
+        y: 0
         width: 20
-        height: 49
+        height: 48
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -115,8 +115,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 8958a2cc883492ff0800000000000000
-      internalID: -60442865172839016
+      spriteID: 56568f72d52e5a610800000000000000
+      internalID: 1631959329722099045
       vertices: []
       indices: 
       edges: []
@@ -135,7 +135,7 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      personabuscando_0: -60442865172839016
+      "ni\xF1abuscando_0": 1631959329722099045
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 
