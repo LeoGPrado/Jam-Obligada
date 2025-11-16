@@ -1,0 +1,507 @@
+fileFormatVersion: 2
+guid: 9793f8dbf03c27e4ca7a95aac4333949
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -6322602624487994284
+    second: tiles techo nieve con nieve_0
+  - first:
+      213: 8069897059807205161
+    second: tiles techo nieve con nieve_1
+  - first:
+      213: -8702241677226839646
+    second: tiles techo nieve con nieve_2
+  - first:
+      213: 1169466082379220654
+    second: tiles techo nieve con nieve_3
+  - first:
+      213: 842605262228525634
+    second: tiles techo nieve con nieve_4
+  - first:
+      213: -5455885126739834190
+    second: tiles techo nieve con nieve_5
+  - first:
+      213: -856660352598972083
+    second: tiles techo nieve con nieve_6
+  - first:
+      213: 7243239517134245243
+    second: tiles techo nieve con nieve_7
+  - first:
+      213: 1235595539246074569
+    second: tiles techo nieve con nieve_8
+  - first:
+      213: 8889480296452079258
+    second: tiles techo nieve con nieve_9
+  - first:
+      213: 8456919257686409120
+    second: tiles techo nieve con nieve_10
+  - first:
+      213: 4948468306036652926
+    second: tiles techo nieve con nieve_11
+  - first:
+      213: 5834129577662330387
+    second: tiles techo nieve con nieve_12
+  - first:
+      213: -4076741765238968603
+    second: tiles techo nieve con nieve_13
+  - first:
+      213: 5836950381456812878
+    second: tiles techo nieve con nieve_14
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: tiles techo nieve con nieve_0
+      rect:
+        serializedVersion: 2
+        x: 5
+        y: 156
+        width: 47
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 45cc07f596a9148a0800000000000000
+      internalID: -6322602624487994284
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tiles techo nieve con nieve_1
+      rect:
+        serializedVersion: 2
+        x: 5
+        y: 112
+        width: 47
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 92717c7ae980eff60800000000000000
+      internalID: 8069897059807205161
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tiles techo nieve con nieve_2
+      rect:
+        serializedVersion: 2
+        x: 55
+        y: 156
+        width: 47
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2a17b4f0d4d6b3780800000000000000
+      internalID: -8702241677226839646
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tiles techo nieve con nieve_3
+      rect:
+        serializedVersion: 2
+        x: 109
+        y: 156
+        width: 47
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ea6c411b437ca3010800000000000000
+      internalID: 1169466082379220654
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tiles techo nieve con nieve_4
+      rect:
+        serializedVersion: 2
+        x: 109
+        y: 111
+        width: 47
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 242910d850981bb00800000000000000
+      internalID: 842605262228525634
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tiles techo nieve con nieve_5
+      rect:
+        serializedVersion: 2
+        x: 159
+        y: 156
+        width: 47
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2bac55d326dc844b0800000000000000
+      internalID: -5455885126739834190
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tiles techo nieve con nieve_6
+      rect:
+        serializedVersion: 2
+        x: 210
+        y: 156
+        width: 47
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d496d26b2f78c14f0800000000000000
+      internalID: -856660352598972083
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tiles techo nieve con nieve_7
+      rect:
+        serializedVersion: 2
+        x: 210
+        y: 111
+        width: 47
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b7dcbd9e6f7258460800000000000000
+      internalID: 7243239517134245243
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tiles techo nieve con nieve_8
+      rect:
+        serializedVersion: 2
+        x: 260
+        y: 156
+        width: 47
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9cac1d2b897b52110800000000000000
+      internalID: 1235595539246074569
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tiles techo nieve con nieve_9
+      rect:
+        serializedVersion: 2
+        x: 6
+        y: 57
+        width: 47
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a9e3cdb2b37cd5b70800000000000000
+      internalID: 8889480296452079258
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tiles techo nieve con nieve_10
+      rect:
+        serializedVersion: 2
+        x: 56
+        y: 57
+        width: 47
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0affe8812430d5570800000000000000
+      internalID: 8456919257686409120
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tiles techo nieve con nieve_11
+      rect:
+        serializedVersion: 2
+        x: 148
+        y: 74
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e7bf79bc4bd7ca440800000000000000
+      internalID: 4948468306036652926
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tiles techo nieve con nieve_12
+      rect:
+        serializedVersion: 2
+        x: 158
+        y: 74
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 316b92ab0fdf6f050800000000000000
+      internalID: 5834129577662330387
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tiles techo nieve con nieve_13
+      rect:
+        serializedVersion: 2
+        x: 168
+        y: 73
+        width: 21
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5eeaee9c6f08c67c0800000000000000
+      internalID: -4076741765238968603
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tiles techo nieve con nieve_14
+      rect:
+        serializedVersion: 2
+        x: 6
+        y: 13
+        width: 47
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e4b605a4273010150800000000000000
+      internalID: 5836950381456812878
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      tiles techo nieve con nieve_0: -6322602624487994284
+      tiles techo nieve con nieve_1: 8069897059807205161
+      tiles techo nieve con nieve_10: 8456919257686409120
+      tiles techo nieve con nieve_11: 4948468306036652926
+      tiles techo nieve con nieve_12: 5834129577662330387
+      tiles techo nieve con nieve_13: -4076741765238968603
+      tiles techo nieve con nieve_14: 5836950381456812878
+      tiles techo nieve con nieve_2: -8702241677226839646
+      tiles techo nieve con nieve_3: 1169466082379220654
+      tiles techo nieve con nieve_4: 842605262228525634
+      tiles techo nieve con nieve_5: -5455885126739834190
+      tiles techo nieve con nieve_6: -856660352598972083
+      tiles techo nieve con nieve_7: 7243239517134245243
+      tiles techo nieve con nieve_8: 1235595539246074569
+      tiles techo nieve con nieve_9: 8889480296452079258
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
