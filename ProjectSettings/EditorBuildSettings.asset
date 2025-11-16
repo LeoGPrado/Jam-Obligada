@@ -17,6 +17,12 @@ EditorBuildSettings:
   - enabled: 1
     path: Assets/Martin/Level2.unity
     guid: fa350353239abed4c8e73610c0b1041f
+  - enabled: 1
+    path: Assets/Martin/Derrota.unity
+    guid: d9bd4af01654bc644b61ae46f91cedb1
+  - enabled: 1
+    path: Assets/Martin/Victoria.unity
+    guid: ea5a429cf3d0e3042acbc56e45dcaebf
   m_configObjects:
     com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 2bcd2660ca9b64942af0de543d8d7100, type: 3}
   m_UseUCBPForAssetBundles: 0

@@ -2005,8 +2005,8 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: 0}
-  m_Type: 0
+  m_Sprite: {fileID: -8423985726666109428, guid: fcab76d718a47554b9445b108c2ac13e, type: 3}
+  m_Type: 2
   m_PreserveAspect: 0
   m_FillCenter: 1
   m_FillMethod: 4
@@ -3260,7 +3260,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!4 &1110863947
 Transform:
   m_ObjectHideFlags: 0
@@ -12247,15 +12247,15 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   m_Material: {fileID: 0}
-  m_Color: {r: 1, g: 0.48584908, b: 0.48584908, a: 1}
+  m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_RaycastTarget: 1
   m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
   m_Maskable: 1
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: 0}
-  m_Type: 0
+  m_Sprite: {fileID: -2333150979443472052, guid: fcab76d718a47554b9445b108c2ac13e, type: 3}
+  m_Type: 2
   m_PreserveAspect: 0
   m_FillCenter: 1
   m_FillMethod: 4
@@ -17496,9 +17496,9 @@ MonoBehaviour:
   arrowSpeed: 0.3
   stagesRequired: 3
   zoneWidth: 70
-  inputKey: 273
-  succesRadius: 45
-  completedColor: {r: 0, g: 0.28506327, b: 1, a: 1}
+  inputKey: 101
+  succesRadius: 70
+  completedColor: {fileID: 9041049993088280332, guid: fcab76d718a47554b9445b108c2ac13e, type: 3}
 --- !u!1 &1885076068
 GameObject:
   m_ObjectHideFlags: 0
@@ -17665,7 +17665,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 3815261175420044029, guid: 685aecd111c940948ad9c131ca1cf530, type: 3}
       propertyPath: m_LocalPosition.x
-      value: 2.59
+      value: 20.22
       objectReference: {fileID: 0}
     - target: {fileID: 3815261175420044029, guid: 685aecd111c940948ad9c131ca1cf530, type: 3}
       propertyPath: m_LocalPosition.y

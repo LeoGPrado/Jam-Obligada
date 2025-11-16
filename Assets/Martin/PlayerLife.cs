@@ -1,4 +1,5 @@
 using UnityEngine;
+using UnityEngine.SceneManagement;
 using UnityEngine.UI;
 
 public class PlayerLife : MonoBehaviour
@@ -31,7 +32,7 @@ public class PlayerLife : MonoBehaviour
 
         if (currentLife == 0)
         {
-            //Defeat logic
+            SceneManager.LoadScene("Derrota");
         }
     }
     private void UpdateUI()
