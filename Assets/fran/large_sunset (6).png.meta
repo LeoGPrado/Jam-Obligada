@@ -112,10 +112,10 @@ TextureImporter:
       name: large_sunset (6)_0
       rect:
         serializedVersion: 2
-        x: 29
-        y: 63
-        width: 35
-        height: 17
+        x: 89
+        y: 191
+        width: 101
+        height: 47
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -134,10 +134,10 @@ TextureImporter:
       name: large_sunset (6)_1
       rect:
         serializedVersion: 2
-        x: 181
-        y: 33
-        width: 81
-        height: 57
+        x: 545
+        y: 101
+        width: 239
+        height: 167
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -156,10 +156,10 @@ TextureImporter:
       name: large_sunset (6)_2
       rect:
         serializedVersion: 2
-        x: 64
-        y: 40
-        width: 39
-        height: 14
+        x: 194
+        y: 122
+        width: 113
+        height: 38
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -178,10 +178,10 @@ TextureImporter:
       name: large_sunset (6)_3
       rect:
         serializedVersion: 2
-        x: 105
-        y: 28
-        width: 44
-        height: 13
+        x: 317
+        y: 86
+        width: 128
+        height: 35
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
