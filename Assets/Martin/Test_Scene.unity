@@ -3743,7 +3743,7 @@ Tilemap:
     second:
       serializedVersion: 2
       m_TileIndex: 6
-      m_TileSpriteIndex: 6
+      m_TileSpriteIndex: 15
       m_TileMatrixIndex: 0
       m_TileColorIndex: 0
       m_TileObjectToInstantiateIndex: 65535
@@ -4188,8 +4188,8 @@ Tilemap:
     m_Data: {fileID: -5589664403440696418, guid: bb10cf83ed123ff42b55c8377fd14a39, type: 3}
   - m_RefCount: 4
     m_Data: {fileID: 9180251791023625898, guid: bb10cf83ed123ff42b55c8377fd14a39, type: 3}
-  - m_RefCount: 1
-    m_Data: {fileID: -2136464288153343608, guid: bb10cf83ed123ff42b55c8377fd14a39, type: 3}
+  - m_RefCount: 0
+    m_Data: {fileID: 0}
   - m_RefCount: 0
     m_Data: {fileID: 0}
   - m_RefCount: 6
@@ -4206,8 +4206,8 @@ Tilemap:
     m_Data: {fileID: -3926759211464601419, guid: d857a182bfee6234a8f7793bf42c5c42, type: 3}
   - m_RefCount: 0
     m_Data: {fileID: 0}
-  - m_RefCount: 0
-    m_Data: {fileID: 0}
+  - m_RefCount: 1
+    m_Data: {fileID: -2136464288153343608, guid: bb10cf83ed123ff42b55c8377fd14a39, type: 3}
   - m_RefCount: 1
     m_Data: {fileID: -2943368869531217807, guid: bb10cf83ed123ff42b55c8377fd14a39, type: 3}
   m_TileMatrixArray:
