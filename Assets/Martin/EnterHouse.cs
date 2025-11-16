@@ -6,10 +6,13 @@ public class EnterHouse : MonoBehaviour
     [SerializeField] private Transform enterPos;
     private bool inRange;
     public bool canEnterHouse = true;
+    public bool isFake = false;
 
     private Transform player;
+    private PlayerLife playerLife;
     private void Start()
     {
+        playerLife = GameObject.FindAnyObjectByType<PlayerLife>();
     }
     private void Update()
     {
@@ -41,7 +44,14 @@ public class EnterHouse : MonoBehaviour
         {
             if (Input.GetKeyDown(KeyCode.E))
             {
-                MovePlayerInside();
+                if (!isFake)
+                {
+                    MovePlayerInside();
+                }
+                else
+                {
+                    playerLife.OnFail();
+                }
             }
         }
     }
