@@ -15,7 +15,6 @@ public class Gift : MonoBehaviour
     private QuickTimeEvent QTE;
     void Start()
     {
-        player = GameObject.FindGameObjectWithTag("Player").GetComponent<Transform>();
         QTE = FindAnyObjectByType<QuickTimeEvent>();
 
         gift.SetActive(true);
@@ -24,6 +23,10 @@ public class Gift : MonoBehaviour
 
     void Update()
     {
+        if (player != null)
+        {
+            player = GameObject.FindGameObjectWithTag("Player").GetComponent<Transform>();
+        }
         CheckDistance();
         GetInput();
     }
