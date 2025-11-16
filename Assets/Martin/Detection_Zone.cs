@@ -31,7 +31,7 @@ public class Detection_Zone : MonoBehaviour
             if (timer <= 0f)
             {
                 checking = true;
-                timer = checkDuration;  // start checking
+                timer = checkDuration; 
             }
         }
         else
