@@ -17,6 +17,9 @@ public class OutOfBound : MonoBehaviour
         if (player == null)
         {
             player = GameObject.FindGameObjectWithTag("Player");
+        }
+        if(player != null)
+        {
             playerPos = player.GetComponent<Transform>();
         }
     }

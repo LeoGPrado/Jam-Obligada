@@ -32,7 +32,7 @@ public class QuickTimeEvent : MonoBehaviour
     void Start()
     {
         barWidth = bar.rect.width;
-        gameObject.SetActive(false);
+        //gameObject.SetActive(false);
     }
 
     void Update()

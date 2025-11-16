@@ -8,7 +8,8 @@ public class EnterHouse : MonoBehaviour
     public bool canEnterHouse = true;
     public bool isFake = false;
 
-    private Transform player;
+    private GameObject player;
+    private Transform playerPos;
     private PlayerLife playerLife;
     private void Start()
     {
@@ -18,15 +19,19 @@ public class EnterHouse : MonoBehaviour
     {
         if (player == null)
         {
-            player = GameObject.FindGameObjectWithTag("Player").GetComponent<Transform>();
+            player = GameObject.FindGameObjectWithTag("Player");
         }
-        CheckDistance();
+        if (player != null)
+        {
+            playerPos = player.GetComponent<Transform>();
+            CheckDistance();
+        }
         TryEnterHouse();
     }
 
     private void CheckDistance()
     {
-        float distance = Vector2.Distance(transform.position, player.transform.position);
+        float distance = Vector2.Distance(transform.position, playerPos.position);
 
         if(distance <= minDistance)
         {
@@ -58,6 +63,6 @@ public class EnterHouse : MonoBehaviour
 
     private void MovePlayerInside()
     {
-        player.position = enterPos.position;
+        playerPos.position = enterPos.position;
     }
 }

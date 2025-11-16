@@ -6,7 +6,8 @@ public class ExitHouse : MonoBehaviour
     [SerializeField] private Transform exitPos;
     private bool inRange;
 
-    private Transform player;
+    private GameObject player;
+    private Transform playerPos;
     private void Start()
     {
     }
@@ -14,9 +15,13 @@ public class ExitHouse : MonoBehaviour
     {
         if (player == null)
         {
-            player = GameObject.FindGameObjectWithTag("Player").GetComponent<Transform>();
+            player = GameObject.FindGameObjectWithTag("Player");
         }
-        CheckDistance();
+        if(player != null)
+        {
+            playerPos = player.GetComponent<Transform>();
+            CheckDistance();
+        }
         TryEnterHouse();
     }
 
@@ -47,6 +52,6 @@ public class ExitHouse : MonoBehaviour
 
     private void MovePlayerInside()
     {
-        player.position = exitPos.position;
+        playerPos.position = exitPos.position;
     }
 }

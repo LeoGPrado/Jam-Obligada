@@ -7,19 +7,21 @@ public class Gift : MonoBehaviour
     [SerializeField] private GameObject gift;
     [SerializeField] private GameObject replacedGift;
     [SerializeField] private UnityEvent action;
+    [SerializeField] private QuickTimeEvent QTE;
 
     private bool inRange;
     private bool hasStartedQTE;
     public bool replaced = false;
     public bool isFail = false;
 
-    private Transform player;
+    private GameObject player;
+    private Transform playerPos;
     private Player_Movement player_Move;
     private Animator anim;
-    private QuickTimeEvent QTE;
+    //private QuickTimeEvent QTE;
     void Start()
     {
-        QTE = FindAnyObjectByType<QuickTimeEvent>();
+        //QTE = FindAnyObjectByType<QuickTimeEvent>();
 
         gift.SetActive(true);
         replacedGift.SetActive(false);
@@ -29,17 +31,22 @@ public class Gift : MonoBehaviour
     {
         if (player == null)
         {
-            player = GameObject.FindGameObjectWithTag("Player").GetComponent<Transform>();
+            player = GameObject.FindGameObjectWithTag("Player");
+            
+        }
+        if( player != null)
+        {
             anim = GameObject.FindGameObjectWithTag("Player").GetComponentInChildren<Animator>();
             player_Move = GameObject.FindGameObjectWithTag("Player").GetComponent<Player_Movement>();
+            playerPos = player.GetComponent<Transform>();
+            CheckDistance();
         }
-        CheckDistance();
         GetInput();
     }
 
     private void CheckDistance()
     {
-        float distance = Vector2.Distance(transform.position, player.position);
+        float distance = Vector2.Distance(transform.position, playerPos.position);
 
         if(distance <= minsDistance)
         {
