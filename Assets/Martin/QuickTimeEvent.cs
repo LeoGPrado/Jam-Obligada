@@ -16,7 +16,7 @@ public class QuickTimeEvent : MonoBehaviour
     [SerializeField] private float zoneWidth = 70f;
     [SerializeField] private KeyCode inputKey = KeyCode.X;
     [SerializeField] private float succesRadius = 45f;
-    [SerializeField] private Color completedColor = Color.green;
+    [SerializeField] private Sprite completedColor;
 
     private List<RectTransform> activeZones = new List<RectTransform>();
     private HashSet<RectTransform> completedZones = new HashSet<RectTransform>();
@@ -157,7 +157,7 @@ public class QuickTimeEvent : MonoBehaviour
     {
         // Change color but stay visible
         Image img = zone.GetComponent<Image>();
-        img.color = completedColor;
+        img.sprite = completedColor;
 
         completedZones.Add(zone);
     }
