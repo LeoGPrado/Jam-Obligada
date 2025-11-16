@@ -1,8 +1,10 @@
 using System.Collections.Generic;
 using UnityEngine;
+using UnityEngine.SceneManagement;
 
 public class Gift_Manager : MonoBehaviour
 {
+    [SerializeField] private string nextLevel;
     private List<Gift> validGifts = new List<Gift>();
 
     void Start()
@@ -51,5 +53,6 @@ public class Gift_Manager : MonoBehaviour
         }
 
         Debug.Log("WIN!");
+        SceneManager.LoadScene(nextLevel);
     }
 }
