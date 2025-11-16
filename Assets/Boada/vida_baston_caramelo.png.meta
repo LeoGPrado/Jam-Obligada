@@ -1,10 +1,10 @@
 fileFormatVersion: 2
-guid: b8335cdb261fbe44dbeb6473b06d9aa1
+guid: c728bee0e1483eb43a968667bf2e32ca
 TextureImporter:
   internalIDToNameTable:
   - first:
-      213: 5262791988959064926
-    second: vida_baston_caramelo_0
+      213: -7547656901321014878
+    second: vida_baston_caramelo 1_0
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -100,10 +100,10 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: vida_baston_caramelo_0
+      name: vida_baston_caramelo 1_0
       rect:
         serializedVersion: 2
-        x: 3
+        x: 5
         y: 4
         width: 86
         height: 24
@@ -115,8 +115,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: e533da43e61390940800000000000000
-      internalID: 5262791988959064926
+      spriteID: 2a14c369906514790800000000000000
+      internalID: -7547656901321014878
       vertices: []
       indices: 
       edges: []
@@ -135,7 +135,7 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      vida_baston_caramelo_0: 5262791988959064926
+      vida_baston_caramelo 1_0: -7547656901321014878
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 
