@@ -12,6 +12,8 @@ public class Player_Movement : MonoBehaviour
     private bool isDetectable = true;
     public bool canMove = true;
     private bool facingRight = true;
+    private bool isJumping = false;
+
 
 
     private Rigidbody2D rb2D;
@@ -29,8 +31,13 @@ public class Player_Movement : MonoBehaviour
     void Update()
     {
         anim.SetBool("isGrounded", IsGrounded());
+
+        if (IsGrounded() && isJumping)
+            isJumping = false;
+
         Jump();
         Hide();
+
     }
     private void FixedUpdate()
     {
@@ -60,15 +67,12 @@ public class Player_Movement : MonoBehaviour
 
     private void Jump()
     {
-        if (IsGrounded())
+        if (IsGrounded() && Input.GetButtonDown("Jump"))
         {
-            if (Input.GetButtonDown("Jump"))
-            {
-                anim.SetTrigger("jump");
-                rb2D.linearVelocity = new Vector2(rb2D.linearVelocity.x, 0f);
-
-                rb2D.AddForce(Vector2.up * jumpForce, ForceMode2D.Impulse);
-            }
+            isJumping = true;
+            anim.SetTrigger("jump");
+            rb2D.linearVelocity = new Vector2(rb2D.linearVelocity.x, 0f);
+            rb2D.AddForce(Vector2.up * jumpForce, ForceMode2D.Impulse);
         }
     }
 
@@ -90,6 +94,8 @@ public class Player_Movement : MonoBehaviour
             else
             {
                 anim.SetBool("isCrouching", false);
+                anim.SetTrigger("standUp");
+
 
                 isDetectable = true;
                 canMove = true;
@@ -122,6 +128,6 @@ public class Player_Movement : MonoBehaviour
 
     private bool IsGrounded()
     {
-        return Physics2D.Raycast(groundCheck.position, Vector2.down, 0.3f, whatIsGround);
+        return Physics2D.Raycast(groundCheck.position, Vector2.down, 0.1f, whatIsGround);
     }
 }
